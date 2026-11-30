@@ -22,6 +22,7 @@ from .topk_workspace import (
 )
 from .native import (
     dsv41_gather_index_k_int8,
+    dsv41_gather_index_k_fp8,
     fuse_act_quant_and_store_index_k_cache,
     fuse_qk_quant_and_store_index_k_cache,
     fused_quantize_and_store_mla_kv_cache,
@@ -31,6 +32,7 @@ from .native import (
 
 __all__ = [
     "dsv41_gather_index_k_int8",
+    "dsv41_gather_index_k_fp8",
     "minimax_cp_cache_scatter",
 
     "prefill_gather_physical_kv",
