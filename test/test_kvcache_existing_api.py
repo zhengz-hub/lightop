@@ -28,6 +28,7 @@ NATIVE_KVCACHE_APIS = [
 ]
 
 WRAPPED_KVCACHE_APIS = [
+    "dsv41_gather_index_k_fp8",
     "gather_and_maybe_dequant_cache",
     "minimax_cp_cache_scatter",
     "dequantize_k_cache_paged_hcu_counted",

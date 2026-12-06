@@ -100,6 +100,11 @@ DIRECT_INT8_INDEXER_APIS = [
     "sparse_paged_mqa_logits",
 ]
 
+DIRECT_FP8_INDEXER_APIS = [
+    "dsv41_indexer_rope_fp8",
+    "dsv41_gather_index_k_fp8",
+]
+
 
 @pytest.mark.parametrize("name", EXISTING_ATTENTION_APIS)
 def test_existing_attention_api_is_direct_reexport(name):
@@ -131,6 +136,7 @@ def test_attention_public_api_inventory():
         + NEW_ATTENTION_APIS
         + ADDITIONAL_ATTENTION_APIS
         + DIRECT_INT8_INDEXER_APIS
+        + DIRECT_FP8_INDEXER_APIS
     )
     for name in (
         "dsv41_build_swa_token_ids", "dsv41_remap_indices_to_staging",
